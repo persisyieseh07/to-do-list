@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 0 20px;
+    background-color: rgb(225, 225, 235);
+}
+h1 {
+    text-align: center;
+    color:  #062926;
+    margin-top: 20px;
+}
+#todo-form {
+    display: flex;
+    margin-top: 80px;
+    
+}
+#todo-input {
+    flex-grow: 6;
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+#add-button {
+    padding: 6px 16px;
+    font-size: 16px;
+    background-color: #14595e;
+    color: white;
+    border: none;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+    border-radius: 20px;
+}
+#add-button:hover {
+    background-color: #062926;
+    
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+.task-text {
+    flex-grow: 1;
+}
+.complete-btn, .delete-btn {
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+}
+.complete-btn {
+    background-color: #14595e;
+    color: white;
+}
+.delete-btn {
+    background-color: #e31405;
+    color: white;
+}
